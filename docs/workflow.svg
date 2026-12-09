@@ -38,7 +38,7 @@
 <rect x="943" y="638" width="6" height="172" rx="3" fill="#ffc77c"/>
 <text x="969" y="665" font-size="30" fill="#ffc77c">轻量版  B · 最少必要资产</text>
 <text x="969" y="710" font-size="25" fill="#dbe7f5">一个视觉锚点，必要的人物或产品参考</text>
-<text x="969" y="748" font-size="25" fill="#dbe7f5">通常3–4个生成源镜头；最多4个</text>
+<text x="969" y="748" font-size="25" fill="#dbe7f5">按动作选择1–4条镜头素材</text>
 <text x="969" y="786" font-size="25" fill="#dbe7f5">不做完整图册，不逐镜等待用户确认</text>
 <path d="M480 835 L480 870" stroke="#7c91ad" stroke-width="4" fill="none"/>
 <polygon points="471,857 489,857 480,870" fill="#7c91ad"/>
@@ -108,7 +108,7 @@
 <rect x="88" y="2025" width="6" height="129" rx="3" fill="#58d6ca"/>
 <text x="114" y="2052" font-size="30" fill="#58d6ca">05  声音与精确剪辑</text>
 <text x="114" y="2097" font-size="25" fill="#dbe7f5">旁白 / 配乐 / 环境声分轨；实际发音与画面逐句对应；音乐避让、响度处理</text>
-<text x="114" y="2135" font-size="25" fill="#dbe7f5">精确源入出点；字幕和品牌UI后期添加；真实第0帧封面；保留原素材与旧版本</text>
+<text x="114" y="2135" font-size="25" fill="#dbe7f5">精确源入出点；字幕和品牌UI后期添加；按平台选择封面；保留原素材与旧版本</text>
 <path d="M900 2179 L900 2214" stroke="#7c91ad" stroke-width="4" fill="none"/>
 <polygon points="891,2201 909,2201 900,2214" fill="#7c91ad"/>
 <rect x="70" y="2217" width="1660" height="175" rx="20" fill="#172437" stroke="#32455f" stroke-width="2"/>
